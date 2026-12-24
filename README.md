@@ -1,11 +1,11 @@
 # Nikil Krishna
 
-Undergraduate student at SASTRA Deemed University, Thanjavur.
+PhD, IIT Kharagpur
 
-Structural computational biology, drug design automation, molecular dynamics, and protein binder design.
+Structural computational biology, drug design, molecular dynamics, and protein binder design.
+Currently working on computational quantum chemistry to understand enzyme catalysis mechanisms.
 
-
-## Developer stack
+## Stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -142,4 +142,4 @@ I work across molecular visualization, simulation, drug design automation, and p
 
 ## Contact
 
-Open to research conversations, computational biology collaborations, and technical discussions.
+Open to research conversations,collaborations, and technical discussions.
